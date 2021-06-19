@@ -1,8 +1,30 @@
 ## Android Studio 설치
 
 https://developer.android.com/studio 접속 <br>
-![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4.PNG)
+![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/android_stdio.PNG)
 
 android-studio-ide-202.7351085-windows.exe 설치<br>
 
+![components](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/as_components.PNG)
+개발자 테스트를 위해서 Andorid Virtual Device 체크<br>
 
+![kotlin](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/kotlin_plugin_update.PNG)
+코틀린 플러그인을 같이 설치해준다.<br>
+
+![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/standard.PNG)
+standard 설치<br>
+
+![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/finish.PNG)
+설치 완료<br>
+
+![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/as_install_ok.PNG)
+설치가 모두 완료된 이후 처음 시작<br>
+
+![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/as_auto_update_off.PNG)
+auto update 옵션 off<br>
+
+![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/android11(R)%ED%99%95%EC%9D%B8.PNG)
+SDK 확인 android11(R) 사용<br>
+
+![](https://github.com/kwl3434/RoutinePlay/blob/Pre-Alpha/IMAGE/docs/google_play_services.PNG)
+구글 서비스 툴 설치<br>
